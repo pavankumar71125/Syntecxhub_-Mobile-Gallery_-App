@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Gallery App</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fa;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      cursor: pointer;
+    }
+
+    .card img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      transition: transform 0.5s ease, filter 0.5s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.1);
+      filter: brightness(70%);
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      padding: 15px;
+      color: #fff;
+      background: rgba(0,0,0,0.6);
+      transform: translateY(100%);
+      transition: transform 0.4s ease;
+      text-align: center;
+    }
+
+    .card:hover .caption {
+      transform: translateY(0);
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 20px;
+      }
+    }
+     </style>
+</head>
+<body>
+
+  <h1>Image Gallery</h1>
+
+  <div class="gallery">
+
+    <div class="card">
+      <img src="Desktop wallpaper - Serene mountain road.jpg" alt="">
+      <div class="caption">Road</div>
+    </div>
+
+    <div class="card">
+      <img src="download (15).jpg" alt="">
+      <div class="caption">Car</div>
+    </div>
+
+    <div class="card">
+      <img src="download (16).jpg" alt="">
+      <div class="caption">Windows</div>
+    </div>
+
+    <div class="card">
+      <img src="PankajSakina_ Photo.jpg" alt="">
+      <div class="caption">Chai Samosa</div>
+    </div>
+
+    <div class="card">
+      <img src="download (11).jpg" alt="">
+      <div class="caption">Budha</div>
+    </div>
+
+    <div class="card">
+      <img src="download (17).jpg" alt="">
+      <div class="caption">Bike</div>
+    </div>
+
+    <div class="card">
+      <img src="eagle 27.jpg" alt="">
+      <div class="caption">Eagle</div>
+    </div>
+
+    <div class="card">
+      <img src="Partho Mondal.jpg" alt="">
+      <div class="caption">Farmor</div>
+    </div>
+
+    <div class="card">
+      <img src="Les plus beaux couchers de soleil au monde _ GO Voyages - Le blog voyage.jpg" alt="">
+      <div class="caption">Tajmahal</div>
+    </div>
+
+    <div class="card">
+      <img src="Mapping the Indian Subcontinent_ Physical and Political Geography Explained.jpg" alt="">
+      <div class="caption">India Map</div>
+    </div>
+
+  </div>
+</body>
+</html>
